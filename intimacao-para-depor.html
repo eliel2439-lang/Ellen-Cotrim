@@ -2388,7 +2388,7 @@ if(false&&sig){
 })();
 
 </script>
-<script id="cga-fx-premium-js">
+<script id="cga-fx-premium-js" type="text/plain">
 /* ===== CGA · BRASÃO VIVO — motor WebGL único (sem bibliotecas) =====
    Um único contexto WebGL fora da tela desenha todas as cenas e copia o
    resultado para pequenos canvas 2D em cada lugar do site. Só renderiza o que
@@ -3258,7 +3258,11 @@ try{if(RM||!('IntersectionObserver' in window))return;
  addEventListener('hashchange',()=>setTimeout(prep,120));setTimeout(prep,200);
 }catch(e){}
 })();
-</script>
+</script><script>/* desempenho: no celular o motor 3D so comeca depois que a pagina abriu, ou no primeiro toque */(function(){var s=document.getElementById('cga-fx-premium-js');if(!s)return;var ok=false;function go(){if(ok)return;ok=true;var n=document.createElement('script');n.id='cga-fx-premium-run';n.text=s.textContent;document.body.appendChild(n);}
+if(!matchMedia('(max-width:980px)').matches){go();return;}
+['touchstart','pointerdown','scroll','keydown'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+function later(){setTimeout(function(){if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1500});else go();},3500);}
+if(document.readyState==='complete')later();else addEventListener('load',later);})();</script>
 <div aria-hidden="true" class="cga-reading-track"><span id="cga-reading-progress"></span></div>
 <nav aria-label="Acesso rápido no celular" class="cga-mobile-bar"><a data-cga-nav="home" href="index.html" data-h="#inicio"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z"></path></svg><span>Início</span></a><a data-cga-nav="areas" href="areas-de-atuacao.html" data-h="#areas-de-atuacao"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3v18M5 7h14M3 7l-2 5a4 4 0 0 0 8 0L7 7m10 0-2 5a4 4 0 0 0 8 0l-2-5"></path></svg><span>Áreas</span></a><a data-cga-nav="guide" href="blog.html" data-h="#blog"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5a3 3 0 0 1 3-3h14v18H7a3 3 0 0 0-3 3V5zm0 15a3 3 0 0 1 3-3h14M8 7h9M8 11h7"></path></svg><span>Conteúdos</span></a><a data-cga-nav="chat" href="contato.html" data-h="#contato"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 9 9 0 0 1-4-.9L3 20l1.5-4.5a8.5 8.5 0 1 1 15.5-4z"></path></svg><span>Contato</span></a></nav>
 <script id="cga-mobile-v2-js">
