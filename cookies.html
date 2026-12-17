@@ -3193,9 +3193,8 @@ try{if(RM||!('IntersectionObserver' in window))return;
  addEventListener('hashchange',()=>setTimeout(prep,120));setTimeout(prep,200);
 }catch(e){}
 })();
-</script><script>/* desempenho: no celular o motor 3D so comeca depois que a pagina abriu, ou no primeiro toque */(function(){var s=document.getElementById('cga-fx-premium-js');if(!s)return;var ok=false;function go(){if(ok)return;ok=true;var n=document.createElement('script');n.id='cga-fx-premium-run';n.text=s.textContent;document.body.appendChild(n);}
-if(!matchMedia('(max-width:980px)').matches){go();return;}
-['touchstart','pointerdown','scroll','keydown'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+</script><script>/* desempenho: o motor 3D so comeca depois que a pagina abriu, ou no primeiro toque */(function(){var s=document.getElementById('cga-fx-premium-js');if(!s)return;var ok=false;function go(){if(ok)return;ok=true;var n=document.createElement('script');n.id='cga-fx-premium-run';n.text=s.textContent;document.body.appendChild(n);}
+['touchstart','pointerdown','mousemove','wheel','scroll','keydown'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
 function later(){setTimeout(function(){if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1500});else go();},3500);}
 if(document.readyState==='complete')later();else addEventListener('load',later);})();</script>
 <div aria-hidden="true" class="cga-reading-track"><span id="cga-reading-progress"></span></div>
