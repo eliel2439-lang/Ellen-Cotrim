@@ -17,6 +17,7 @@ p{font-family:system-ui,Arial,sans-serif;font-size:17px;opacity:.85;max-width:46
 a{display:inline-block;font-family:system-ui,Arial,sans-serif;font-size:16px;color:#3a1116;background:#c9a45c;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:600;margin:6px}
 a.s{background:transparent;color:#c9a45c;border:1px solid #c9a45c}
 </style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B9KDECFZZ6');addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B9KDECFZZ6';document.head.appendChild(s);},1200);});</script>
 </head>
 <body>
 <main>
@@ -26,5 +27,8 @@ a.s{background:transparent;color:#c9a45c;border:1px solid #c9a45c}
 <a href="/">Ir para a página inicial</a>
 <a class="s" href="https://wa.me/5518991414617">Falar no WhatsApp</a>
 </main>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'',t=null;
+if(/wa\.me\/|api\.whatsapp\.com|whatsapp:\/\//i.test(h))t='clique_whatsapp';else if(/^tel:/i.test(h))t='clique_telefone';else if(/^mailto:/i.test(h))t='clique_email';else if(/google\.[^/]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/i.test(h))t='clique_mapa';
+if(t)gtag('event',t,{pagina:location.pathname,texto_do_botao:(a.textContent||'').trim().slice(0,60)});},true);</script>
 </body>
 </html>
